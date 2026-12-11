@@ -15,7 +15,7 @@
 7. Pyramid Principle: answer first, then 3 supporting points, then evidence.
 
 ## Where it lives
-- Skill: `.claude/skills/strategic-thinking/SKILL.md`
+- Skill: `.claude/skills/strategic-thinking/SKILL.md` (v2, nine principles; this method lives in `references/mckinsey-method.md`)
 - Auto-trigger layers: skill description (model-matched), AGENTS.md/CLAUDE.md rule (always loaded), UserPromptSubmit keyword hook (`.claude/hooks/strategy-trigger.sh`).
 
 ## Session retro

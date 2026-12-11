@@ -1,0 +1,48 @@
+**No, not tomorrow.** Sign up with the new vendor if you like, but keep the current contract until the new one has proven it can restore your data. "Cheaper, found today" is not enough to justify dropping the system that protects everything else.
+
+## Why waiting is the safer call
+
+1. **You'd have no backup in between.** Once the old vendor stops, you're unprotected until the new one finishes a full first backup. That can take days or weeks if you have a lot of data. A ransomware attack, deletion or failed disk during that time could cost you the data.
+2. **Your backup history could disappear.** Older restore points, long-term archives and legal or compliance retention copies usually go away when the contract ends. The new vendor starts with no history.
+3. **The new vendor hasn't been tested.** Nobody has checked yet whether a restore from them actually works, or how fast it is.
+4. **The savings may be smaller than they look.** The listed price leaves out cancellation fees, notice periods, prepaid months you'd lose, fees to download your data, setup effort, and the extra risk.
+5. **Cancelling is hard to undo.** Signing up with a new vendor can be reversed. Cancelling the old one may not be: you could lose your data, your rate and your history. A decision like this deserves more checking.
+
+## A safer plan (about 2–4 weeks)
+
+| Step | Action | Done when |
+|---|---|---|
+| 1 | Read the current contract: notice period, early-exit fees, renewal date, how long data is kept after cancelling, export options | You know the real cost of leaving and the latest date you can cancel |
+| 2 | Check the new vendor: security certifications (SOC 2 / ISO 27001), encryption, where data is stored, how long it keeps backups, whether backups can't be altered or deleted, fees to retrieve data, support terms | No dealbreakers |
+| 3 | Work out the total cost over 3 years for both vendors, not just the monthly price | The savings still hold up |
+| 4 | Sign the new vendor and run both side by side | First full backup finished on the new vendor |
+| 5 | **Test restores** from the new vendor: one file, one database, one whole system, timed | They meet your targets for how fast you need data back and how much recent data you can afford to lose |
+| 6 | Decide what to do with the old history: export it, keep a cheap archive, or accept losing it (ask legal/compliance) | Written sign-off |
+| 7 | Then cancel the old vendor, giving the required notice | Overlap ends |
+
+Paying for both for a month is the cost of never being unprotected.
+
+## Answers that would change the advice
+- Does the current contract auto-renew soon (for example, tomorrow is the cancellation deadline)? If so, **give notice tomorrow but set the end date a few weeks out**, if the contract allows it. Don't cut the service off immediately.
+- Roughly how much data do you have, and do any compliance or retention rules apply?
+- Do you have the new vendor's contract and security documents? I can go through them against the list above.
+
+---
+
+## Strategic Lens
+**#8 40/70 Rule (Decide)**
+- Applies: Cancelling backups can't easily be undone and is high-risk, and you've had less than a day to check the new vendor.
+- Why it matters: Getting this wrong means losing data, not just losing money.
+- Do differently: Split it in two. Signing with the new vendor is quick and reversible; cancelling the old one waits until restores have been tested.
+
+**#5 Value Over Cost (Value)**
+- Applies: A backup is worth exactly what you can restore from it. The price is only one part of the total cost.
+- Why it matters: A cheaper backup that doesn't restore is the most expensive choice.
+- Do differently: Compare 3-year total costs, with tested restore times and retention terms side by side.
+
+**#3 Theory of Constraints (Unblock)**
+- Applies: The real bottleneck is proving the new vendor can restore your data, not the paperwork.
+- Why it matters: Everything else depends on that test.
+- Do differently: Plan restore tests in week 1 and treat them as the go/no-go check.
+
+**Remember:** Don't let go of one trapeze bar until you've caught the next one.

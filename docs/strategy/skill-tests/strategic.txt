@@ -1,0 +1,80 @@
+**Short answer:** Don't make the team choose between tickets and the ERP project ticket by ticket. Split the team into two groups with separate jobs, cut ticket volume before the busy phases of the ERP project, and bring in outside help for those busy phases.
+
+## 1. Check the numbers first
+
+- 300 tickets a month across 6 people is about 50 per person, or 2–3 a day each.
+- **Assumption:** if the average ticket takes about 1 hour including context switching, tickets use about 300 hours a month. That's roughly 2 full-time people's worth of work.
+- **Assumption:** each person has about 130 productive hours a month, so the team has about 780 hours. That leaves around 480 hours for everything else, which is enough for an ERP upgrade if those hours aren't constantly interrupted.
+
+The real risk is interruptions, not total capacity. If all 6 people work tickets and the ERP project at the same time, both slow down. Pull a month of real handling times from your ticket system and redo this calculation.
+
+## 2. Split the team
+
+| Group | People | What they own |
+|---|---|---|
+| **Run team** | 3–4 | All tickets, SLAs, day-to-day operations |
+| **ERP team** | 2–3 (your strongest on systems and integration) | Upgrade, data migration, testing, cutover. They don't take tickets. |
+| **Shield** | 1 person from the run team each week, rotating | Takes every interruption so the others can focus |
+
+Rotate one ERP person back to tickets each quarter if needed for morale and to share knowledge. Don't split anyone 50/50 day to day.
+
+## 3. Cut ticket volume (the highest-value step)
+
+1. **Sort last quarter's tickets by category.** Usually a handful of categories make up most of the volume, such as password resets, access requests, printers, onboarding and "how do I".
+2. **Remove the top 3 causes:** self-service password reset, standard access request forms, a short knowledge base and onboarding checklists.
+3. **Set priority tiers** (P1 outage → P4 request) with SLAs everyone has agreed to. P4 waits during ERP crunch periods, and leadership needs to sign off on that.
+4. **Freeze changes that aren't essential**, like new tools or "nice-to-have" projects, until the ERP go-live.
+
+Cutting volume by 20–30% would free up roughly the same hours as adding another person. That figure is a target, not a promise.
+
+## 4. Plan around the ERP peaks
+
+The ERP workload isn't even across the year. It peaks at **data migration, user acceptance testing and cutover**.
+- Line up temporary help for those windows now: an MSP or contractor to take simple tickets, or more hours from the ERP vendor or partner.
+- Agree on a moratorium for business requests in the 2–4 weeks around cutover.
+- Get the vendor's statement of work to say clearly what they deliver and what your team does.
+
+## 5. Decisions to get from leadership this month
+
+1. **ERP scope.** Do a technical upgrade first and add enhancements later. That's the biggest single factor in schedule risk.
+2. **Ticket SLA trade-off.** P3/P4 response times get longer during ERP peaks. Get this approved in writing.
+3. **Budget for help at the peaks.** It's cheaper than a delayed go-live or a failed cutover. That's an assumption, so check it against your vendor's rates.
+
+## Risks and mitigations
+
+- **One ERP expert becomes a single point of failure:** pair them with someone and document as you go.
+- **Ticket backlog grows anyway:** review it weekly and add contractor capacity if it goes past an agreed limit.
+- **Burnout around cutover:** schedule time off after cutover and avoid back-to-back weekends.
+- **Cutover fails:** keep a tested rollback plan and stay ready to run in parallel.
+
+**Next action:** export the last 90 days of tickets and sort them by category and time spent. Block a 90-minute session this week to do it. Every later decision depends on that data.
+
+---
+
+## Strategic Lens
+**#1 Recursive 80/20 Rule (Focus)**
+- Applies: A few ticket categories probably drive most of the volume, and a few ERP phases carry most of the risk.
+- Why it matters: Tackling the top causes frees more capacity than working faster across everything.
+- Do differently: Remove the top 3 ticket causes instead of trying to close tickets faster.
+
+**#3 Theory of Constraints (Unblock)**
+- Applies: The bottleneck is your key systems people's attention, which tickets keep breaking up.
+- Why it matters: Interrupted ERP work slows down far more than the hours suggest.
+- Do differently: Protect the ERP team completely and route all interruptions through the shield person.
+
+**#4 10x People in 10x Roles (Leverage)**
+- Applies: Your strongest integration people belong on the ERP work, and simpler resources (self-service, an MSP) belong on routine tickets.
+- Why it matters: A senior engineer resetting passwords is the most expensive way to handle that work.
+- Do differently: Assign people by impact, not by who's free.
+
+**#6 Resource Reallocation (Reallocate)**
+- Applies: Freeze non-essential projects, lower P4 SLAs and automate repeated requests.
+- Why it matters: Without stopping something, the plan relies on overtime.
+- Do differently: Get leadership to approve a written "stop/defer" list.
+
+**#8 40/70 Rule (Decide)**
+- Applies: The team split can be reversed, so decide now. ERP scope and the cutover approach are hard to undo, so do more checking there.
+- Why it matters: Waiting on the easy decisions eats time you'll need for the hard ones.
+- Do differently: Set up the split this month and run a formal review of scope and cutover with the vendor.
+
+**Remember:** You can't rebuild the engine while also answering every knock on the garage door, so put someone on the door.
